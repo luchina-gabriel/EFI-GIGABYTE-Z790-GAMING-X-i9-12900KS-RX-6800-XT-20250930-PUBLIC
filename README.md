@@ -1,5 +1,7 @@
 # Hackintosh, Gigabyte Z790 Gaming X AX, Intel Core i9-12900KS, 4x 16 GB DDR5-4800 [64 Gb], AMD Radeon RX 6800 XT
 
+<img width="2325" height="1378" alt="Overview-v2" src="https://github.com/user-attachments/assets/7007f683-85cd-4dd0-a4da-0983d57fa6ea" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.7.1)
